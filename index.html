@@ -1,0 +1,1913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- =========================================================
+         PREMIUM FRONT-END DEVELOPER PORTFOLIO
+         Author: Triumph Ofuru
+         Built with HTML5, CSS3 & JavaScript (Vanilla)
+         ========================================================= -->
+
+    <!-- ================= META ================= -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ================= SEO ================= -->
+    <title>Triumph Ofuru | Front-End Developer</title>
+
+    <meta
+        name="description"
+        content="Premium Front-End Developer Portfolio of Triumph Ofuru. I build fast, responsive and modern web experiences using HTML, CSS and JavaScript."
+    >
+
+    <meta
+        name="keywords"
+        content="Front-End Developer, HTML, CSS, JavaScript, Responsive Design, Portfolio, Web Developer"
+    >
+
+    <meta name="author" content="Triumph Ofuru">
+    <meta name="theme-color" content="#6366F1">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Triumph Ofuru | Front-End Developer">
+    <meta property="og:description" content="Modern responsive Front-End Developer Portfolio.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/">
+    <meta property="og:image" content="https://yourdomain.com/assets/images/og-image.jpg">
+    <meta property="og:site_name" content="Triumph Ofuru">
+
+    <!-- ================= FAVICON ================= -->
+    <link
+        rel="icon"
+        type="image/png"
+        href="assets/images/favicon/favicon.png"
+    >
+
+    <!-- ================= GOOGLE FONTS ================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- ================= FONT AWESOME ================= -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- ================= CSS ================= -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- ================= Domain ================= -->
+    <link rel="canonical" href="https://yourdomain.com/">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+                    PRELOADER
+    =========================================== -->
+
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <span class="preloader__loader"></span>
+    </div>
+
+    <!-- ==========================================
+                SCROLL PROGRESS BAR
+    =========================================== -->
+
+    <div
+        class="scroll-progress"
+        id="scrollProgress"
+        aria-hidden="true">
+    </div>
+
+    <!-- ==========================================
+                SCROLL TO TOP
+    =========================================== -->
+
+    <button
+        class="scroll-top"
+        id="scrollTopBtn"
+        type="button"
+        aria-label="Scroll to top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <!-- ==========================================
+              BACKGROUND DECORATIONS
+    =========================================== -->
+
+    <div class="background-effects" aria-hidden="true">
+
+        <span class="background-effects__blob background-effects__blob--one"></span>
+
+        <span class="background-effects__blob background-effects__blob--two"></span>
+
+        <span class="background-effects__blob background-effects__blob--three"></span>
+
+        <div class="background-effects__grid"></div>
+
+    </div>
+
+    <!-- ==========================================
+                    HEADER
+    =========================================== -->
+
+    <header class="header" id="header">
+
+        <div class="container">
+
+            <nav
+                class="navbar"
+                aria-label="Primary Navigation">
+
+                <!-- Logo -->
+
+                <a
+                    href="#home"
+                    class="navbar__logo">
+
+                    Triumph<span>.</span>
+
+                </a>
+
+                <!-- Navigation -->
+
+                <ul
+                    class="navbar__menu"
+                    id="primary-navigation">
+
+                    <li>
+                        <a href="#home" class="navbar__link active">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#featured" class="navbar__link">
+                            Featured
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#about" class="navbar__link">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#skills" class="navbar__link">
+                            Skills
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#services" class="navbar__link">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#portfolio" class="navbar__link">
+                            Portfolio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact" class="navbar__link">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- Right Side -->
+
+                <div class="navbar__actions">
+
+                    <button
+                        class="theme-toggle"
+                        id="themeToggle"
+                        type="button"
+                        aria-label="Toggle dark mode">
+
+                        <i class="fa-solid fa-moon"></i>
+
+                    </button>
+
+                    <button
+                        class="menu-toggle"
+                        id="menuToggle"
+                        type="button"
+                        aria-label="Open menu"
+                        aria-expanded="false"
+                        aria-controls="primary-navigation">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </button>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- ==========================================
+                    MAIN
+    =========================================== -->
+
+    <main>
+
+        <!-- ==========================================
+                    HERO
+        =========================================== -->
+
+        <section
+            class="hero"
+            id="home">
+
+            <div class="container hero__container">
+
+                <!-- Hero Content -->
+
+                <div class="hero__content">
+
+                    <span class="hero__badge">
+
+                        <i class="fa-solid fa-circle"></i>
+
+                        Available for Work
+
+                    </span>
+
+                    <p class="hero__greeting">
+                        Hello, I'm
+                    </p>
+
+                    <h1 class="hero__title">
+                        Triumph
+                        <span>Ofuru</span>
+                    </h1>
+
+                    <h2 class="hero__subtitle">
+
+                        I'm a
+
+                        <span id="typing-text"></span>
+
+                    </h2>
+
+                    <p class="hero__description">
+
+                        I build fast, responsive and accessible web
+                        experiences that combine clean code with thoughtful UI,
+                        modern design principles and seamless user interactions.
+                        My goal is to transform ideas into beautiful,
+                        high-performing websites that work flawlessly across
+                        every device.
+
+                    </p>
+
+                    <!-- CTA Buttons -->
+
+                    <div class="hero__buttons">
+
+                        <a
+                            href="#projects"
+                            class="btn btn--primary">
+
+                            View Projects
+
+                        </a>
+
+                        <a
+                            href="#contact"
+                            class="btn btn--secondary">
+
+                            Hire Me
+
+                        </a>
+
+                        <a
+                            href="assets/resume/Triumph-Ofuru-CV.pdf"
+                            download
+                            class="btn btn--glass">
+
+                            Download CV
+
+                        </a>
+
+                    </div>
+
+                    <!-- Quick Stats -->
+
+                    <div class="hero__stats">
+
+                        <article class="stat-card">
+
+                            <h3>4+</h3>
+
+                            <p>
+                                Projects Completed
+                            </p>
+
+                        </article>
+
+                        <article class="stat-card">
+
+                            <h3>100%</h3>
+
+                            <p>
+                                Responsive Designs
+                            </p>
+
+                        </article>
+
+                        <article class="stat-card">
+
+                            <h3>Clean</h3>
+
+                            <p>
+                                Code Quality
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Social Links -->
+
+                    <div class="hero__socials">
+
+                        <a
+                            href="https://github.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="GitHub">
+
+                            <i class="fab fa-github"></i>
+
+                        </a>
+
+                        <a
+                            href="https://www.linkedin.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn">
+
+                            <i class="fab fa-linkedin-in"></i>
+
+                        </a>
+
+                        <a
+                            href="https://x.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="X">
+
+                            <i class="fab fa-x-twitter"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Hero Image -->
+
+                <div class="hero__image">
+
+                    <div class="hero__image-wrapper">
+
+                        <!-- Rotating Ring -->
+
+                        <div class="hero__ring"></div>
+
+                        <!-- Floating Tech Icons -->
+
+                        <span class="tech-icon tech-icon--html">
+                            <i class="fa-brands fa-html5"></i>
+                        </span>
+
+                        <span class="tech-icon tech-icon--css">
+                            <i class="fa-brands fa-css3-alt"></i>
+                        </span>
+
+                        <span class="tech-icon tech-icon--js">
+                            <i class="fa-brands fa-js"></i>
+                        </span>
+
+                        <span class="tech-icon tech-icon--git">
+                            <i class="fa-brands fa-git-alt"></i>
+                        </span>
+
+                        <!-- Profile Image -->
+
+                        <img
+                            src="assets/images/my-pics.png"
+                            alt="Portrait of Triumph Ofuru"
+                            class="hero__profile-image">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+                FEATURED PROJECT
+        =========================================== -->
+
+
+<section
+    class="featured-project section"
+    id="featured">
+
+    <div class="container">
+
+        <header class="section-header">
+
+            <span class="section-header__tag">
+                Featured Project
+            </span>
+
+            <h2 class="section-header__title">
+                Personal Finance Tracker
+            </h2>
+
+            <p class="section-header__description">
+
+                A modern personal finance dashboard designed to help
+                users understand and manage their money through a
+                clean, responsive and intuitive interface.
+
+            </p>
+
+        </header>
+
+        <div class="featured-project__content">
+
+            <!-- Featured Project Image -->
+
+            <div class="featured-project__image">
+
+                <img
+                    src="assets/images/triumph-finance-tracker.png"
+                    alt="Personal Finance Tracker dashboard showing financial summaries, transactions and charts"
+                    loading="lazy">
+
+            </div>
+
+            <!-- Featured Project Details -->
+
+            <div class="featured-project__details">
+
+                <h3 class="featured-project__heading">
+
+                    A Smarter Way to Track Your Finances
+
+                </h3>
+
+                <p class="featured-project__text">
+
+                    Personal Finance Tracker is a responsive web
+                    application built to simplify everyday money
+                    management. Users can record income and expenses,
+                    monitor their current balance, review savings and
+                    analyze spending through interactive visualizations.
+
+                </p>
+
+                <p class="featured-project__text">
+
+                    The application uses local storage to preserve
+                    transaction data and provides search, filtering,
+                    responsive layouts and dark/light theme support
+                    for a smooth experience across different devices.
+
+                </p>
+
+                <!-- Technologies -->
+
+                <div class="featured-project__badges">
+
+                    <span class="badge">HTML5</span>
+                    <span class="badge">CSS3</span>
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">Chart.js</span>
+                    <span class="badge">Local Storage</span>
+                    <span class="badge">Responsive UI</span>
+
+                </div>
+
+                <!-- Features -->
+
+                <ul class="featured-project__features">
+
+                    <li>
+                        <i
+                            class="fa-solid fa-check"
+                            aria-hidden="true"></i>
+                        Income & Expense Tracking
+                    </li>
+
+                    <li>
+                        <i
+                            class="fa-solid fa-check"
+                            aria-hidden="true"></i>
+                        Financial Dashboard
+                    </li>
+
+                    <li>
+                        <i
+                            class="fa-solid fa-check"
+                            aria-hidden="true"></i>
+                        Interactive Charts
+                    </li>
+
+                    <li>
+                        <i
+                            class="fa-solid fa-check"
+                            aria-hidden="true"></i>
+                        Search & Transaction Filtering
+                    </li>
+
+                    <li>
+                        <i
+                            class="fa-solid fa-check"
+                            aria-hidden="true"></i>
+                        Local Storage Persistence
+                    </li>
+
+                    <li>
+                        <i
+                            class="fa-solid fa-check"
+                            aria-hidden="true"></i>
+                        Dark & Light Theme
+                    </li>
+
+                </ul>
+
+                <!-- Action Buttons -->
+
+                <div class="featured-project__buttons">
+
+                    <a
+                        href="https://ofurutriumph-art.github.io/triumph-finance/?utm_source=chatgpt.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn--primary"
+                        aria-label="View live demo of Personal Finance Tracker">
+
+                        <i
+                            class="fa-solid fa-arrow-up-right-from-square"
+                            aria-hidden="true"></i>
+
+                        Live Demo
+
+                    </a>
+
+                    <a
+                        href="https://github.com/ofurutriumph-art/triumph-finance?utm_source=chatgpt.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn--secondary"
+                        aria-label="View Personal Finance Tracker GitHub repository">
+
+                        <i
+                            class="fa-brands fa-github"
+                            aria-hidden="true"></i>
+
+                        GitHub Repository
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+        <!-- ==========================================
+                        ABOUT
+        =========================================== -->
+
+        <section
+            class="about section"
+            id="about">
+
+            <div class="container about__container">
+
+                <div class="about__image">
+
+                    <img
+                        src="assets/images/my-pics.png"
+                        alt="About Triumph Ofuru"
+                        loading="lazy">
+
+                </div>
+
+                <div class="about__content">
+
+                    <header class="section-header section-header--left">
+
+                        <span class="section-header__tag">
+                            About Me
+                        </span>
+
+                        <h2 class="section-header__title">
+                            Passionate About Building Modern Web Experiences
+                        </h2>
+
+                    </header>
+
+                    <p>
+
+                        I'm Triumph Ofuru, an aspiring Front-End Developer who
+                        enjoys transforming ideas into responsive and
+                        user-friendly websites. I focus on writing clean,
+                        maintainable code while continuously improving my
+                        skills through practical projects and modern web
+                        development best practices.
+
+                    </p>
+
+                    <p>
+
+                        My goal is to create websites that are visually
+                        appealing, accessible, fast and optimized for users on
+                        every device.
+
+                    </p>
+
+                    <div class="about__buttons">
+
+                        <a
+                            href="#contact"
+                            class="btn btn--primary">
+
+                            Let's Talk
+
+                        </a>
+
+                        <a
+                            href="assets/resume/Triumph-Ofuru-CV.pdf"
+                            download
+                            class="btn btn--glass">
+
+                            Download CV
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+                        SKILLS
+        =========================================== -->
+
+        <section
+            class="skills section"
+            id="skills">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <span class="section-header__tag">
+                        My Skills
+                    </span>
+
+                    <h2 class="section-header__title">
+                        Technologies I Work With
+                    </h2>
+
+                    <p class="section-header__description">
+
+                        I focus on building responsive, accessible and
+                        interactive web applications using modern front-end
+                        technologies.
+
+                    </p>
+
+                </header>
+
+                <div class="skills__grid">
+
+                    <!-- HTML -->
+
+                    <article class="skill-card">
+
+                        <div class="skill-card__top">
+
+                            <i class="fa-brands fa-html5" aria-hidden="true"></i>
+
+                            <div>
+
+                                <h3>HTML5</h3>
+
+                                <p>
+                                    Semantic & Accessible Markup
+                                </p>
+
+                            </div>
+
+                            <span>95%</span>
+
+                        </div>
+
+                        <div 
+                        class="skill-card__progress" 
+                        role="progressbar"
+                        aria-label="HTML skill level"
+                        aria-valuenow="95"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                        >
+
+                            <div
+                                class="skill-card__progress-fill"
+                                data-progress="95">
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- CSS -->
+
+                    <article class="skill-card">
+
+                        <div class="skill-card__top">
+
+                            <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+
+                            <div>
+
+                                <h3>CSS3</h3>
+
+                                <p>
+                                    Responsive Layouts & Animations
+                                </p>
+
+                            </div>
+
+                            <span>90%</span>
+
+                        </div>
+
+                        <div 
+                        class="skill-card__progress"
+                        role="progressbar"
+                        aria-label="CSS skill level"
+                        aria-valuenow="90"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                        >
+
+                            <div
+                                class="skill-card__progress-fill"
+                                data-progress="90">
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- JavaScript -->
+
+                    <article class="skill-card">
+
+                        <div class="skill-card__top">
+
+                            <i class="fa-brands fa-js" aria-hidden="true"></i>
+
+                            <div>
+
+                                <h3>JavaScript</h3>
+
+                                <p>
+                                    Dynamic & Interactive Experiences
+                                </p>
+
+                            </div>
+
+                            <span>85%</span>
+
+                        </div>
+
+                        <div 
+                        class="skill-card__progress"
+                        role="progressbar"
+                        aria-label="JavaScript skill level"
+                        aria-valuenow="85"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                        >
+
+                            <div
+                                class="skill-card__progress-fill"
+                                data-progress="85">
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Git -->
+
+                    <article class="skill-card">
+
+                        <div class="skill-card__top">
+
+                            <i class="fa-brands fa-git-alt" aria-hidden="true"></i>
+
+                            <div>
+
+                                <h3>Git & GitHub</h3>
+
+                                <p>
+                                    Version Control & Collaboration
+                                </p>
+
+                            </div>
+
+                            <span>80%</span>
+
+                        </div>
+
+                        <div 
+                        class="skill-card__progress"
+                        role="progressbar"
+                        aria-label="Git and GitHub skill level"
+                        aria-valuenow="80"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                        >
+
+                            <div
+                                class="skill-card__progress-fill"
+                                data-progress="80">
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Responsive -->
+
+                    <article class="skill-card">
+
+                        <div class="skill-card__top">
+
+                            <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+
+                            <div>
+
+                                <h3>Responsive Design</h3>
+
+                                <p>
+                                    Mobile-First Development
+                                </p>
+
+                            </div>
+
+                            <span>95%</span>
+
+                        </div>
+
+                        <div 
+                        class="skill-card__progress"
+                        role="progressbar"
+                        aria-label="Responsive Design skill level"
+                        aria-valuenow="95"
+                        aria-valuemin="0"
+                        aria-valuemax="100"
+                        >
+
+                            <div
+                                class="skill-card__progress-fill"
+                                data-progress="95">
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+                        SERVICES
+        =========================================== -->
+
+        <section
+            class="services section"
+            id="services">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <span class="section-header__tag">
+                        Services
+                    </span>
+
+                    <h2 class="section-header__title">
+                        What I Can Do For You
+                    </h2>
+
+                    <p class="section-header__description">
+
+                        I create responsive, modern and user-focused websites
+                        with performance, accessibility and maintainability in
+                        mind.
+
+                    </p>
+
+                </header>
+
+                <div class="services__grid">
+
+                    <article class="service-card">
+
+                        <div class="service-card__icon">
+
+                            <i class="fa-solid fa-code" aria-hidden="true"></i>
+
+                        </div>
+
+                        <h3 class="service-card__title">Front-End Development</h3>
+
+                        <p class="service-card__description">
+
+                            Responsive websites built with semantic HTML,
+                            modern CSS and clean JavaScript.
+
+                        </p>
+
+                         <ul class="service-card__list">
+
+        <li>
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
+            Responsive layouts
+        </li>
+
+        <li>
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
+            Semantic HTML
+        </li>
+
+        <li>
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
+            Modern CSS
+        </li>
+
+    </ul>
+
+
+
+                    </article>
+
+                    <article class="service-card">
+
+                        <div class="service-card__icon">
+
+                            <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+
+                        </div>
+
+                        <h3 class="service-card__title">Responsive Web Design</h3>
+
+                        <p class="service-card__description">
+
+                            Mobile-first layouts optimized for desktops,
+                            tablets and smartphones.
+
+                        </p>
+
+
+
+                         <ul class="service-card__list">
+
+        <li>
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
+            Responsive layouts
+        </li>
+
+        <li>
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
+            Semantic HTML
+        </li>
+
+        <li>
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
+            Modern CSS
+        </li>
+
+    </ul>
+
+
+                    </article>
+
+                    <article class="service-card">
+
+                        <div class="service-card__icon">
+
+                            <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+
+                        </div>
+
+                        <h3 class="service-card__title">Modern UI Development</h3>
+
+                        <p class="service-card__description">
+
+                            Beautiful user interfaces focused on usability,
+                            accessibility and performance.
+
+                        </p>
+
+
+
+                         <ul class="service-card__list">
+
+        <li>
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
+            Responsive layouts
+        </li>
+
+        <li>
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
+            Semantic HTML
+        </li>
+
+        <li>
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
+            Modern CSS
+        </li>
+
+    </ul>
+
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+                    PORTFOLIO
+        =========================================== -->
+
+
+
+
+
+
+                    <div class="container" id="projects">
+
+                <header class="section-header">
+
+                    <span class="section-header__tag">
+                        Portfolio
+                    </span>
+
+                    <h2 class="section-header__title">
+                        Featured Projects
+                    </h2>
+
+                    <p class="section-header__description">
+                        A selection of projects showcasing responsive design,
+                        clean code and modern front-end development.
+                    </p>
+
+                </header>
+
+                <!-- Portfolio Filter -->
+
+                <div class="portfolio__filter" role="group" aria-label="Project Filter">
+
+                    <button
+                        class="portfolio__filter-btn active"
+                        data-filter="all"
+                        type="button">
+                        All
+                    </button>
+
+                    <button
+                        class="portfolio__filter-btn"
+                        data-filter="web"
+                        type="button">
+                        Web
+                    </button>
+
+                    <button
+                        class="portfolio__filter-btn"
+                        data-filter="app"
+                        type="button">
+                        App
+                    </button>
+
+                </div> 
+
+                <!-- Portfolio Grid -->
+
+
+
+
+                <div class="portfolio__grid">
+
+    <!-- ==========================================
+            PROJECT 1 — CALCULATOR
+    =========================================== -->
+
+    <article
+        class="project-card"
+        data-category="app">
+
+        <img
+            src="assets/images/triumph-calculator.png"
+            alt="Triumph Calculator application interface"
+            loading="lazy">
+
+        <div class="project-card__content">
+
+            <h3>
+                Triumph Calculator
+            </h3>
+
+<p>
+    A modern and responsive calculator application featuring
+    arithmetic operations, calculation history, keyboard support,
+    theme switching, and persistent data using LocalStorage.
+</p>
+
+            <div class="project-card__badges">
+
+                <span class="badge">HTML5</span>
+                <span class="badge">CSS3</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">LocalStorage</span>
+                <span class="badge">Responsive UI</span>
+
+            </div>
+
+            <div class="project-card__buttons">
+
+                <a
+                    href="https://ofurutriumph-art.github.io/triumph-calculator/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--primary"
+                    aria-label="View Calculator App live demo">
+
+                    <i
+                        class="fa-solid fa-arrow-up-right-from-square"
+                        aria-hidden="true"></i>
+
+                    Live Demo
+
+                </a>
+
+                <a
+                    href="https://github.com/ofurutriumph-art/triumph-calculator"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--secondary"
+                    aria-label="View Calculator App GitHub repository">
+
+                    <i
+                        class="fa-brands fa-github"
+                        aria-hidden="true"></i>
+
+                    GitHub Repository
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- ==========================================
+            PROJECT 2 — TODO APP
+    =========================================== -->
+
+    <article
+        class="project-card"
+        data-category="app">
+
+        <img
+            src="assets/images/triumph-task-manager - Copy.png"
+            alt="Triumph Task Manager application interface"
+            loading="lazy">
+
+        <div class="project-card__content">
+
+            <h3>
+                Triumph Task Manager
+            </h3>
+
+            <p>
+
+                A modern task management application that helps users
+                organize daily tasks, track progress, search and filter
+                tasks, with persistent storage and a responsive interface.
+
+            </p>
+
+            <div class="project-card__badges">
+
+                <span class="badge">HTML5</span>
+                <span class="badge">CSS3</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">Local Storage</span>
+                <span class="badge">Responsive Design</span>
+
+            </div>
+
+            <div class="project-card__buttons">
+
+                <a
+                    href="https://ofurutriumph-art.github.io/triumph-task-manager/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--primary"
+                    aria-label="View Todo App live demo">
+
+                    <i
+                        class="fa-solid fa-arrow-up-right-from-square"
+                        aria-hidden="true"></i>
+
+                    Live Demo
+
+                </a>
+
+                <a
+                    href="https://github.com/ofurutriumph-art/triumph-task-manager"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--secondary"
+                    aria-label="View Todo App GitHub repository">
+
+                    <i
+                        class="fa-brands fa-github"
+                        aria-hidden="true"></i>
+
+                    GitHub Repository
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- ==========================================
+            PROJECT 3 — RESTAURANT LANDING PAGE
+    =========================================== -->
+
+    <article
+        class="project-card"
+        data-category="web">
+
+        <img
+            src="assets/images/triumph-bite.png"
+            alt="Modern restaurant landing page"
+            loading="lazy">
+
+        <div class="project-card__content">
+
+            <h3>
+                Restaurant Landing Page
+            </h3>
+
+            <p>
+
+                A modern restaurant website focused on attractive
+                presentation, responsive layouts and an engaging
+                browsing experience across devices.
+
+            </p>
+
+            <div class="project-card__badges">
+
+                <span class="badge">HTML5</span>
+                <span class="badge">CSS3</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">Responsive Design</span>
+
+            </div>
+
+            <div class="project-card__buttons">
+
+                <a
+                    href="https://ofurutriumph-art.github.io/triumph-bites/?utm_source=chatgpt.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--primary"
+                    aria-label="View Restaurant Landing Page live demo">
+
+                    <i
+                        class="fa-solid fa-arrow-up-right-from-square"
+                        aria-hidden="true"></i>
+
+                    Live Demo
+
+                </a>
+
+                <a
+                    href="https://github.com/ofurutriumph-art/triumph-bites?utm_source=chatgpt.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--secondary"
+                    aria-label="View Restaurant Landing Page GitHub repository">
+
+                    <i
+                        class="fa-brands fa-github"
+                        aria-hidden="true"></i>
+
+                    GitHub Repository
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- ==========================================
+            PROJECT 4 — PERSONAL FINANCE TRACKER
+    =========================================== -->
+
+    <article
+        class="project-card"
+        data-category="app">
+
+        <img
+            src="assets/images/triumph-finance-tracker.png"
+            alt="Personal Finance Tracker dashboard"
+            loading="lazy">
+
+        <div class="project-card__content">
+
+            <h3>
+                Personal Finance Tracker
+            </h3>
+
+            <p>
+
+                A responsive finance dashboard for tracking income,
+                expenses and savings with interactive charts,
+                transaction filtering, search and persistent data.
+
+            </p>
+
+            <div class="project-card__badges">
+
+                <span class="badge">HTML5</span>
+                <span class="badge">CSS3</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">Chart.js</span>
+                <span class="badge">Local Storage</span>
+
+            </div>
+
+            <div class="project-card__buttons">
+
+                <a
+                    href="https://ofurutriumph-art.github.io/triumph-finance/?utm_source=chatgpt.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--primary"
+                    aria-label="View Personal Finance Tracker live demo">
+
+                    <i
+                        class="fa-solid fa-arrow-up-right-from-square"
+                        aria-hidden="true"></i>
+
+                    Live Demo
+
+                </a>
+
+                <a
+                    href="https://github.com/ofurutriumph-art/triumph-finance?utm_source=chatgpt.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--secondary"
+                    aria-label="View Personal Finance Tracker GitHub repository">
+
+                    <i
+                        class="fa-brands fa-github"
+                        aria-hidden="true"></i>
+
+                    GitHub Repository
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </article>
+
+</div>
+
+
+            </div>
+
+        </section>
+
+
+
+
+
+        <!-- ==========================================
+                      TESTIMONIALS
+        =========================================== -->
+
+<section
+    class="testimonials section"
+    id="testimonials"
+    aria-labelledby="testimonials-title">
+
+    <div class="container">
+
+        <header class="section-header">
+
+            <span class="section-header__tag">
+                Testimonials
+            </span>
+
+            <h2
+                class="section-header__title"
+                id="testimonials-title">
+                What People Can Expect
+            </h2>
+
+            <p class="section-header__description">
+
+                I'm building my career through meaningful projects,
+                continuous learning and a commitment to creating
+                reliable digital experiences.
+
+            </p>
+
+        </header>
+
+
+        <div class="testimonials__grid">
+
+            <!-- ==========================================
+                    TESTIMONIAL CARD 1
+            =========================================== -->
+
+            <article class="testimonial-card">
+
+                <div class="testimonial-card__icon">
+
+                    <i
+                        class="fa-solid fa-code"
+                        aria-hidden="true"></i>
+
+                </div>
+
+                <div class="testimonial-card__content">
+
+                    <h3>
+                        Clean Development
+                    </h3>
+
+                    <p>
+
+                        I focus on writing clean, organized and
+                        maintainable code that is easy to understand,
+                        improve and build upon.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- ==========================================
+                    TESTIMONIAL CARD 2
+            =========================================== -->
+
+            <article class="testimonial-card">
+
+                <div class="testimonial-card__icon">
+
+                    <i
+                        class="fa-solid fa-mobile-screen-button"
+                        aria-hidden="true"></i>
+
+                </div>
+
+                <div class="testimonial-card__content">
+
+                    <h3>
+                        Responsive Experiences
+                    </h3>
+
+                    <p>
+
+                        Every interface I build is designed to work
+                        smoothly across phones, tablets and desktop
+                        devices.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- ==========================================
+                    TESTIMONIAL CARD 3
+            =========================================== -->
+
+            <article class="testimonial-card">
+
+                <div class="testimonial-card__icon">
+
+                    <i
+                        class="fa-solid fa-comments"
+                        aria-hidden="true"></i>
+
+                </div>
+
+                <div class="testimonial-card__content">
+
+                    <h3>
+                        Clear Communication
+                    </h3>
+
+                    <p>
+
+                        I value clear communication, thoughtful
+                        feedback and understanding the goals behind
+                        every project before writing the code.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- ==========================================
+                TESTIMONIALS NOTE
+        =========================================== -->
+
+        <div class="testimonials__note">
+
+            <i
+                class="fa-solid fa-quote-left"
+                aria-hidden="true"></i>
+
+            <p>
+
+                Client and collaborator testimonials will be added
+                here as I continue working on real-world projects.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+        <!-- ==========================================
+                    TESTIMONIALS
+        =========================================== 
+
+        <section
+            class="testimonials section"
+            id="testimonials">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <span class="section-header__tag">
+                        Testimonials
+                    </span>
+
+                    <h2 class="section-header__title">
+                        What People Say
+                    </h2>
+
+                </header>
+
+                <div class="testimonials__grid">
+
+                    <article class="testimonial-card">
+
+                        <div class="testimonial-card__stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            "Professional, reliable and delivered exactly
+                            what we needed."
+                        </p>
+
+                        <h3>John Doe</h3>
+
+                        <span>Business Owner</span>
+
+                    </article>
+
+                    <article class="testimonial-card">
+
+                        <div class="testimonial-card__stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            "Excellent attention to detail and responsive
+                            design."
+                        </p>
+
+                        <h3>Sarah Williams</h3>
+
+                        <span>Startup Founder</span>
+
+                    </article>
+
+                    <article class="testimonial-card">
+
+                        <div class="testimonial-card__stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            "Clean code, smooth communication and great
+                            user experience."
+                        </p>
+
+                        <h3>Michael Johnson</h3>
+
+                        <span>Product Manager</span>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section> -->
+
+        <!-- ==========================================
+                    CONTACT
+        =========================================== -->
+
+        <section
+            class="contact section"
+            id="contact">
+
+            <div class="container">
+
+                <header class="section-header">
+
+                    <span class="section-header__tag">
+                        Contact
+                    </span>
+
+                    <h2 class="section-header__title">
+                        Let's Work Together
+                    </h2>
+
+                    <p class="section-header__description">
+                        Have a project in mind? I'd love to hear from you.
+                    </p>
+
+                </header>
+
+                <form
+                    class="contact-form"
+                    id="contactForm"
+                    autocomplete="on"
+                    novalidate>
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                            autocomplete="name"
+                            placeholder="Your full name">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            autocomplete="email"
+                            placeholder="you@example.com">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            required
+                            placeholder="Project inquiry">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            required
+                            placeholder="Tell me about your project..."
+                        ></textarea>
+
+                    </div>
+
+                    <p
+                        class="form-status"
+                        id="form-status"
+                        role="status"
+                        aria-live="polite"
+                        aria-atomic="true">
+                    </p>
+    
+                    <button
+                        type="submit"
+                        class="btn btn--primary">
+
+                        Send Message
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+                    FOOTER
+    =========================================== -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <a
+                href="#home"
+                class="footer__logo">
+
+                Triumph<span>.</span>
+
+            </a>
+
+            <p class="footer__text">
+                Building modern, responsive and accessible web experiences.
+            </p>
+
+            <div class="footer__socials">
+
+                <a
+                    href="https://github.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub">
+
+                    <i class="fab fa-github" aria-hidden="true"></i>
+
+                </a>
+
+                <a
+                    href="https://linkedin.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+
+                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+
+                </a>
+
+                <a
+                    href="https://x.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="X">
+
+                    <i class="fab fa-x-twitter" aria-hidden="true"></i>
+
+                </a>
+
+            </div>
+
+            <p class="footer__copyright">
+                &copy; 2026 Triumph Ofuru. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ==========================================
+                    JAVASCRIPT
+    =========================================== -->
+
+    <script src="js/main.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/typing.js" defer></script>
+    <script src="js/portfolio.js" defer></script>
+    <script src="js/scroll.js" defer></script>
+    <script src="js/reveal.js" defer></script>
+    <script src="js/contact.js" defer></script>
+
+</body>
+</html>
+
